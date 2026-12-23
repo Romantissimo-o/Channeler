@@ -1,11 +1,12 @@
 # Channeler
 
-프로젝트를 고르고 계정을 고르면 Claude Code나 Codex를 바로 열어 주는 Windows용 무료 앱입니다. 작업 환경은 그대로 두고 AI 계정만 바꿉니다.
+프로젝트를 고르고 채널(AI 계정)을 고르면 Claude Code나 Codex를 바로 열어 주는 Windows용 무료 앱입니다. 작업 환경은 그대로 두고 AI 계정만 바꿉니다.
 
-- **프로젝트별로 엽니다.** 자주 쓰는 폴더를 등록해 두고, 고른 계정으로 새 터미널을 엽니다. 프로젝트마다 마지막에 쓴 계정을 기억합니다.
-- **계정을 여러 개 씁니다.** 계정을 추가할 때 "똑같은 환경"을 켜면 설정, MCP, 플러그인, 스킬, 대화 기록을 기본 계정과 같이 쓰고 로그인과 사용량만 따로 갑니다.
-- **남은 한도를 봅니다.** 계정마다 5시간·주간 사용량과 초기화 시각을 보여 줍니다. 확인할 때 AI 요청은 나가지 않습니다.
+- **프로젝트별로 엽니다.** 자주 쓰는 폴더를 등록해 두고, 고른 채널로 새 터미널을 엽니다. 프로젝트마다 마지막에 쓴 채널을 기억합니다.
+- **계정을 여러 개 씁니다.** 계정을 추가할 때 "똑같은 환경"을 켜면 설정, MCP, 플러그인, 스킬, 대화 기록을 기본 채널과 같이 쓰고 로그인과 사용량만 따로 갑니다.
+- **남은 한도를 봅니다.** 채널마다 5시간·주간 사용량과 초기화 시각을 보여 줍니다. 확인할 때 AI 요청은 나가지 않습니다.
 - **다른 AI로 이어갑니다.** Claude Code에서 하던 대화를 Codex에서, 또는 그 반대로 이어서 엽니다. 최근 대화를 메모로 만들어 새 AI가 먼저 읽게 합니다.
+- **10개 언어를 지원합니다.** 처음에는 Windows 표시 언어를 따르고, 톱니바퀴에서 바꿀 수 있습니다.
 - **로그인 정보를 다루지 않습니다.** 로그인은 공식 CLI 화면에서 하고, 앱은 비밀번호나 토큰을 읽거나 저장하지 않습니다.
 
 ## 설치
@@ -50,13 +51,13 @@ Claude와 Claude Code는 Anthropic의, Codex는 OpenAI의 상표입니다. Chann
 
 ## English
 
-Channeler is a free Windows launcher for Claude Code and Codex. Pick a project, pick an account, and it opens the CLI in a new terminal. Accounts can share one environment (settings, MCP servers, plugins, skills, history) while sign-ins and usage stay separate. It shows each account's remaining limits and can hand your latest conversation over from one AI to the other.
+Channeler is a free Windows launcher for Claude Code and Codex. Pick a project, pick a channel (an AI account), and it opens the CLI in a new terminal. Accounts can share one environment (settings, MCP servers, plugins, skills, history) while sign-ins and usage stay separate. It shows each account's remaining limits and can hand your latest conversation over from one AI to the other.
 
 - **Install:** download `Channeler_<version>_x64-setup.exe` from the [latest release](https://github.com/Romantissimo-o/Channeler/releases/latest) and run it. If SmartScreen warns about an unknown publisher (the build is not code-signed), click **More info → Run anyway**.
 - **Updates:** the app shows an update button when a release is out; updates are signature-checked.
 - **Requirements:** Windows 10/11 x64, WebView2 runtime, and Claude Code or Codex CLI with your own account.
 - **Privacy:** you sign in through the official CLIs; the app never reads or stores passwords or tokens. Handing a conversation over sends part of it to the provider of the AI you open. The app asks the first time.
-- **License:** proprietary freeware by Romantissimo Inc., free for personal and commercial use; see [EULA.txt](EULA.txt) and [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt). The UI is Korean only.
+- **License:** proprietary freeware by Romantissimo Inc., free for personal and commercial use; see [EULA.txt](EULA.txt) and [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt). The UI follows the Windows display language (Korean, English, Japanese, Simplified and Traditional Chinese, Spanish, Brazilian Portuguese, German, French or Russian) and can be changed with the gear button.
 - **Issues:** [GitHub Issues](https://github.com/Romantissimo-o/Channeler/issues).
 
 Claude and Claude Code are trademarks of Anthropic; Codex is a trademark of OpenAI. Channeler is not affiliated with either company.
