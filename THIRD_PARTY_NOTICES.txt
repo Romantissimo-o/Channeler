@@ -7,7 +7,7 @@ Channeler에는 아래 오픈소스 구성 요소가 들어 있으며, 각 구�
 Source code of components under MPL-2.0 is available, unmodified, from the URLs listed for them.
 MPL-2.0 구성 요소는 수정하지 않고 사용했으며, 소스는 표기한 주소에서 받을 수 있습니다.
 
-Generated 2026-12-25 · 389 components
+Generated 2026-12-28 · 389 components
 
 ====================================================================================================
 Part 1. Components
